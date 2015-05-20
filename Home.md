@@ -2,25 +2,25 @@
 
 The module adds the voxels entity. You spawn it like this:
 
-`
+```lua
 local myVoxels = ents.Create("voxels")
-`
+```
 
 This should be done on the server side. You should not try creating, configuring
 or interacting with voxels on the client side. They are networked to the client automatically.
 
 Voxels are configured by setting their config variable. Like this:
 
-`
+```lua
 myVoxels.config = {key1 = value1,key2 = value2}
-`
+```
 
 Once you configure the voxels, spawn them. You can also change the position of the voxels entity. Changing the rotation is not reccomended.
 
-`
+```lua
 myVoxels:SetPos(Vector(-12800,-12800,0))
 myVoxels:Spawn()
-`
+```
 
 You cannot change the config settings once the voxels are spawned.
 
@@ -85,12 +85,12 @@ The atlas must be a VMT/VTF pair, not a PNG.
 
 Here is a sample VMT:
 
-`
+```
 "VertexLitGeneric"
 {
 	$basetexture TEXTURENAME
 }
-`
+```
 
 Your atlas texture should have dimensions that are powers of 2. Otherwise it will be resized to a power of 2 and create artifacts.
 
