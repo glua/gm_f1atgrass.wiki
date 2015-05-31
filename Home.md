@@ -15,6 +15,6 @@ You can select which type of block gets placed using the dropdown in the context
 
 ## Console Commands
 These commands can only be used from the server console.
-- voxl_reset: Resets the map. **THIS WILL MAKE THE SERVER HANG AND WILL PAUSE CHUNK GENERATION**
+- voxl_reset: Resets the map. **THIS WILL MAKE THE SERVER HANG AND WILL PAUSE CHUNK GENERATION!**
 - voxl_save filename: Saves the map to a file. Do not include a path or extension.
-- voxl_load filename: Loads the map from a file. Use the same name as you used with voxl_save. **THIS WILL MAKE THE SERVER HANG AND WILL PAUSE CHUNK GENERATION**
+- voxl_load filename: Loads the map from a file. Use the same name as you used with voxl_save. **THIS WILL MAKE THE SERVER HANG AND WILL PAUSE CHUNK GENERATION!**
