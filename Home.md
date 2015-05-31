@@ -5,7 +5,7 @@ Start gmod and run the gm_f1atgrass map, **OR** connect to the testing server at
 The world may take a few minutes to generate.
 
 ## Weapons
-The testbed comes with a number of weapons that can place and remove blocks. You spawn with all of them.
+The testbed comes with a number of weapons that can place and remove blocks. You spawn with all of them in your first group of weapons.
 
 You can select which type of block gets placed using the dropdown in the context menu.
 
